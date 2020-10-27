@@ -1,3 +1,5 @@
+Für die App "sein ein Held - rette die Welt" hat das Projekt-Team folgende Personas festgelegt. Diese repräsentieren typische Personengruppen, welche die App nutzen werden, 
+
 # Karl (14 Jahre), Schüler
 
 * hat keine Geschwister
@@ -24,3 +26,10 @@
 * hat 5 Enkel
 * hat von einem Enkel ein iPhone 7 bekommen
 * die Enkel erklären ihr, wie WhatsApp etc. funktioniert
+
+# Fabienne, Betreiberin
+
+* hat eine kleine Tochter
+* Nutzt ihren PC für E-Mail und Office
+* Hat ein Smartphone
+* Nutzt das Internet ca. 1,5 Stunden pro Tag
