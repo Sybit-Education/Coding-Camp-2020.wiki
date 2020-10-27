@@ -5,4 +5,4 @@ Jeder kann mit oftmals keinen Dingen einen Beitrag für eine bessere Welt beitra
 
 ## Zielgruppe
 
-Um die Zielgruppe festzulegen, wurden im Team [Persona]s festgelegt.
+Um die Zielgruppe festzulegen, wurden im Team [Personas](Persona) festgelegt.
