@@ -9,4 +9,4 @@ Um die Zielgruppe festzulegen, wurden im Team [Personas](Persona) festgelegt.
 
 ## Screendesign
 
-Anhand von Mockups, die am Whiteboard entstanden sind, werden die Screendesigns umgesetzt.
+Anhand von Mockups, die am Whiteboard entstanden sind, werden die [Screen Designs](Screen Designs) umgesetzt.
