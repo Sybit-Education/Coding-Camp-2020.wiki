@@ -6,3 +6,7 @@ Jeder kann mit oftmals keinen Dingen einen Beitrag für eine bessere Welt beitra
 ## Zielgruppe
 
 Um die Zielgruppe festzulegen, wurden im Team [Personas](Persona) festgelegt.
+
+## Screendesign
+
+Anhand von Mockups, die am Whiteboard entstanden sind, werden die Screendesigns umgesetzt.
